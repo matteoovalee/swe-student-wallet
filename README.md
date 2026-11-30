@@ -27,7 +27,7 @@ Smart features:
 | UI/UX design | Sai | @MightBeKuki |
 | Development | Xiang | @xiangjinyu19-netizen |
 | Testing | Abbod | @AbdullahAbbod |
-| Review, user tests, evidence (joined in Week 8) | Abrar | @ahnaf-297 |
+| Review (joined in Week 8) | Abrar | @ahnaf-297 |
 
 Abrar joined the group on 11 Nov (Week 8), with the lecturer's approval. He had no group and all the other groups had five members, so we are six. His tasks start in Sprint 4 and the rest of the project does not wait for them. See `01-Planning/project-plan.md`.
 
