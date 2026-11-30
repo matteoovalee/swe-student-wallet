@@ -42,3 +42,16 @@ Type follows the lesson on NFRs: product, organizational or external.
 - It does not make real payments or money transfers; the rate alert only tells the student that the rate is good.
 - It does not give financial advice; the forecast is only an estimate based on past spending.
 - It does not support spending in currencies other than MYR; the home currencies (EUR, USD, CNY, INR, SAR) are used only for exchange rates and the forecast.
+
+## Survey evidence
+
+The anonymous survey of 20 international students at Taylor's (#27, full results in [survey/survey-questions.md](survey/survey-questions.md)) confirmed these requirements:
+
+| Survey result | Requirements |
+|---|---|
+| 16 of 20 students get their money mainly from family; apart from MYR, they receive EUR, USD, CNY, INR and SAR | FR-06, FR-12 |
+| 6 of 20 students do not track their spending | FR-01, FR-04 |
+| 65% would use automatic expense sorting | FR-02 |
+| 50% would use the end-of-month forecast | FR-06 |
+| 55% would use the exchange rate alert | FR-07 |
+| Sponsor access: 25% yes, 40% maybe, 35% no | FR-09, FR-10 (access stays optional and under the student's control) |
