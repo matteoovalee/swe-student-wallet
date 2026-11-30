@@ -9,7 +9,7 @@
 | UI/UX design | Sai | @MightBeKuki |
 | Development | Xiang | @xiangjinyu19-netizen |
 | Testing | Abbod | @AbdullahAbbod |
-| Review, user tests, evidence (joined in Week 8) | Abrar | @ahnaf-297 |
+| Review (joined in Week 8) | Abrar | @ahnaf-297 |
 
 ## Team change (11 Nov, Week 8)
 
