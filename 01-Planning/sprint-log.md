@@ -41,3 +41,17 @@ The use case list of #5 is now inside the use case diagram issue, so Hizkia can 
 ## Re-planning (18 Nov)
 
 The lecturer moved the group presentation to Week 11. Sprint 4 stays as planned: the smart features, the user tests and the first version of the report. The report is written in one shared document and each member writes his own chapters. Sprint 5 is for the final report and the presentation.
+
+## Sprint 4 (16-26 Nov): smart features and testing
+
+Planned: forecast and rate alert (tests first), Forecast and alerts page, demo login with roles, running the test cases, user tests, final traceability matrix, report chapters.
+
+Done: forecast and alert tests (#75) before the code (#77), Forecast and alerts page (#78), exchange rates refactoring (#79), survey results (#76), demo login (#82), test results (#85), user tests with five students (#84), fix of TC-09 with a regression test (#88), pytest as a required check on main (#87), final traceability matrix (#89). Each member wrote his report chapter in the shared document. Not done: the alpha test (#54). The GitHub screenshots (#55) were taken over by Matteo for the report.
+
+What went wrong: two test cases failed (TC-09 and TC-22). The test cases were run at the end of the sprint, so the fixes came after the run, and a manual retest of TC-09 is not recorded.
+
+What we change: in a next project, run the test cases of a feature as soon as it is merged, not at the end.
+
+## Sprint 5 (27 Nov - 2 Dec): submission
+
+Final report in LaTeX, releases v0.3-tested and v1.0-final, slides and group presentation.
